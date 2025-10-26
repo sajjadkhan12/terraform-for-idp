@@ -6,4 +6,5 @@ module "gke_cluster" {
   node_locations     = ["us-central1-a", "us-central1-b"]
   initial_node_count = 1
   machine_type       = "e2-medium"
+  
 }

@@ -10,6 +10,7 @@ resource "google_container_cluster" "primary" {
   subnetwork = "default"
 
   node_locations = var.node_locations
+  deletion_protection = false
 }
 
 resource "google_container_node_pool" "primary_nodes" {
